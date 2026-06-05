@@ -1,0 +1,25 @@
+# .gitignore for this workspace
+
+# Build and install artifacts
+build/
+install/
+
+# Runtime logs
+log/
+
+# VS Code workspace files
+.vscode/
+
+# GitHub workflows and config
+.github/
+
+# Environment files
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
